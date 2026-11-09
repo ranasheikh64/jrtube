@@ -4,6 +4,13 @@ from app.api.v1.videos import router as videos_router
 from app.api.v1.feed import router as feed_router
 from app.core.config import settings
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
+import utils.transport
+import utils.session
 app = FastAPI(title=settings.PROJECT_NAME)
 
 # Setup CORS
